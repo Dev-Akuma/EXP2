@@ -2,7 +2,6 @@ import React from 'react';
 import 'bootstrap/dist/css/bootstrap.min.css';
 
 function App() {
-  // Define your CSS as a JavaScript object
   const styles = {
     appContainer: {
       width: '100vw',
@@ -30,7 +29,6 @@ function App() {
 
   return (
     <div style={styles.appContainer}>
-      {/* Navigation Bar with Inline Style */}
       <nav className="navbar navbar-dark shadow-sm" style={styles.headerGradient}>
         <div className="container">
           <span className="navbar-brand mb-0 h1 fw-bold">UI Design using bootstrap</span>
@@ -40,7 +38,6 @@ function App() {
       <div className="container">
         <div className="row justify-content-center">
 
-          {/* Form Component */}
           <div className="col-md-6">
             <div style={styles.formBox}>
               <h4 className="mb-4 fw-bold">Contact Form</h4>
