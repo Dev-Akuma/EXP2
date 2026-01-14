@@ -4,15 +4,18 @@ import './App.css'
 
 function App() {
   return (
-    <Card style={{width:300, margin:"20px auto"}}>
-      <CardContent>
-        <h1> Material UI Component</h1>
-        <TextField label="Enter Text" variant="outlined" fullWidth margin="normal" />
-        <Button variant="contained" color="primary" fullWidth>
-          Submit
-        </Button>
-      </CardContent>
-    </Card>
+    <div className="app-root">
+      <div className="app-card">
+        <h1 className="app-title">Material UI Component</h1>
+
+        <TextField
+          className="app-input"
+          fullWidth
+          label="Enter Text"
+        />
+        <Button className="app-button" fullWidth variant="contained">SUBMIT</Button>
+      </div>
+    </div>
   );
 }
 
